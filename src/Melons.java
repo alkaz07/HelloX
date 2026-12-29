@@ -14,19 +14,19 @@ public class Melons {
         return melons;
     }
     static int findMinOrMax(int[] nums,boolean mode){
-        int max = nums[0];
+        int m = nums[0];
         for (int num:nums) {
             if (mode) {
-                if (num < max) {
-                    max = num;
+                if (num < m) {
+                    m = num;
                 }
             }
             else{
-                if(num > max){
-                    max = num;
+                if(num > m){
+                    m = num;
                 }
             }
         }
-        return max;
+        return m;
     }
 }
